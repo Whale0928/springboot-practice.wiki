@@ -1,5 +1,5 @@
-Welcome to the springboot-practice wiki!
+이 페이지는 깃허브 위키의 메인 페이지입니다.
 
-## Table of Contents
-
-- wiki [Home](wiki/Home.md)
+- 1
+- 2
+- 3
